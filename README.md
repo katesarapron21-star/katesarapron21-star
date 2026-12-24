@@ -1,7 +1,7 @@
 
 # My Resume
 
-![ภาพปกหน้า](cover.jpg)
+![ภาพโปรไฟล์](images/cover.jpg)
 
 ## เกศราพร ศรีหมาด
 **Katesarapron Seemart**
@@ -44,11 +44,11 @@
 
 ### ใบประกาศนียบัตรการอบรม
 
-![ใบประกาศนียบัตร](certificate.jpg)
+![ใบประกาศนียบัตร](images/certificate.jpg)
 
 ### ภาพกิจกรรม
 
-![ภาพขณะทำกิจกรรมฝึกปฏิบัติ](activity.jpg)
+![ภาพกิจกรรม](images/activity.jpg)
 
 ---
 
